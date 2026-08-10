@@ -1,0 +1,45 @@
+{
+  "expo": {
+    "name": "Noter",
+    "slug": "noter",
+    "owner": "harshitpant92",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "scheme": "whatsappnotes",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.harshit.whatsappnotes"
+    },
+    "android": {
+      "package": "com.harshit.whatsappnotes",
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-share-intent",
+        {
+          "iosActivationRules": {
+            "NSExtensionActivationSupportsText": true
+          },
+          "androidIntentFilters": ["text/*"]
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "73772a0c-14d2-4387-aa09-c0dafb6ebb17"
+      }
+    }
+  }
+}
